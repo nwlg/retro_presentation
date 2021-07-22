@@ -1,0 +1,15 @@
+[13:26] Susan Devlin
+L&LGaming made me love computers - why I am coderDon't want to do technicalI do MSX >> more know CommodoreClassical retro gaming movementWhy do them now? Nostlagia new mini consoles with eumlatorHow evolved since 70sTetris KGB storyET movie game - made in 2 weeks, worst ever Atari, buried in NevadaHow difficult to create these games - no OS, low memory, graphicsEverything you want conosle to do - you need to code everything, prepare all bits/data, compression, algorithimsIf big is faster, if compressFight between space vs speedScreenshot of game on twitter is bigger than gameWant to explain limitations, think about algortihims, how optimise, be more organisedWant to make realise there is a community of doing these things
+
+[13:27] Susan Devlin
+from older one...L&LAlex suggested talk about gamingNot about assemblyShare about coding for less resourcesStopped my YouTube channel - spanish, earned money, 30 pupils, took lot of time to research, did as guide/remembering for myselfThinking to write a book - never seen in English/SpanishHow to do 3d isometric or straight line >> needs a lot of maths, processors don't multiplyDid write book in Spain with friend - C library for MSX
+
+[13:28] Susan Devlin
+from what I remember the start will be about Classical retro gaming movement
+
+[13:29] Susan Devlin
+and then pick 5 things about coding for less resources / tricky things to do like straight lines 
+
+[13:29] Susan Devlin
+anyways, make a start & we nail down the high-level content/stricture when talk next week
+
